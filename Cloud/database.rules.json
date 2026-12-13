@@ -1,0 +1,3 @@
+{"rules":{"rooms":{"$room":{".read":"auth != null","$uid":{".write":"auth != null && auth.uid === $uid",
+ ".validate":"newData.hasChildren(['car','nick'])","nick":{".validate":"newData.isString() && newData.val().length <= 20"},"mod":{".validate":"newData.isString() && newData.val().length <= 7500"},
+ "s":{".validate":"newData.hasChildren(['x','z','a'])"}}}}}}
